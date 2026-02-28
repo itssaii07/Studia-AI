@@ -1,6 +1,6 @@
-# Vivitsu 🚀
+# Studia-AI
 
-Vivitsu is a comprehensive, AI-enhanced productivity and study platform built with a modern web stack. It integrates real-time collaboration, social networking, gamification, AI assistance via RAG (Retrieval-Augmented Generation), and Web3 credentials into a single ecosystem to help users manage their tasks, notes, sessions, and connections effectively.
+Studia-AI is a comprehensive, AI-enhanced productivity and study platform built with a modern web stack. It integrates real-time collaboration, social networking, gamification, AI assistance via RAG (Retrieval-Augmented Generation), and Web3 credentials into a single ecosystem to help users manage their tasks, notes, sessions, and connections effectively.
 
 ## 🌟 Key Features
 
@@ -40,7 +40,7 @@ Vivitsu is a comprehensive, AI-enhanced productivity and study platform built wi
 This repository is organized as a monorepo containing both the Client and Server codebases:
 
 ```
-Vivitsu/
+Studia-AI/
 ├── Client/                 # React + Vite Frontend application
 │   ├── public/             # Static assets
 │   ├── src/                # Front-end React Source code (Components, Pages, Stores)
@@ -74,7 +74,7 @@ Before you begin, ensure you have the following installed on your machine:
 1. **Clone the repository:**
    ```bash
    git clone <your-repository-url>
-   cd Vivitsu-main
+   cd Studia-AI-main
    ```
 
 2. **Install all dependencies natively:**
@@ -114,7 +114,7 @@ Before you begin, ensure you have the following installed on your machine:
 
 ## 🛡️ Security
 
-Vivitsu takes application security seriously by implementing:
+Studia-AI takes application security seriously by implementing:
 - Comprehensive middleware defenses: `helmet`, `cors`, `express-rate-limit`, `hpp`.
 - NoSQL Injection protection via `express-mongo-sanitize`.
 - Defensive graceful shutdown strategies for DB & Socket cleanly unmounting. 
@@ -124,4 +124,4 @@ Vivitsu takes application security seriously by implementing:
 
 ## 📜 License
 
-Created for Vivitsu. All rights reserved.
+Created for Studia-AI. All rights reserved.
