@@ -1,0 +1,15 @@
+{
+  "name": "vivitsu-root",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root package for Vivitsu project",
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix Server\" \"npm run dev --prefix Client\"",
+    "install:all": "npm install && npm install --prefix Client && npm install --prefix Server",
+    "build": "npm run build --prefix Client",
+    "start": "npm start --prefix Server"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
